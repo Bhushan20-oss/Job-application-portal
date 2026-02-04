@@ -1,0 +1,82 @@
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.cardHeader h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.jobId {
+  font-size: 13px;
+  color: #777;
+}
+
+.cardBody p {
+  margin: 6px 0;
+  color: #444;
+}
+
+.cardFooter {
+  margin-top: 15px;
+  text-align: right;
+}
+
+.viewBtn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.viewBtn:hover {
+  background-color: #1d4ed8;
+}
+
+.empty {
+  text-align: center;
+  margin-top: 80px;
+  color: #555;
+}
+
+.empty h2 {
+  margin-bottom: 10px;
+}
